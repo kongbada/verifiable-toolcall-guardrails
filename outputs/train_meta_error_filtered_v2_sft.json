@@ -1,0 +1,53 @@
+{
+  "experiment_tag": "v2_50_25_25",
+  "arm": "error_filtered",
+  "train_file": "data\\when2call_clean\\block6_v2_error_filtered_100.jsonl",
+  "adapter_dir": "outputs\\adapters\\error_filtered_sft_v2_50_25_25",
+  "samples": 100,
+  "class_budgets": {
+    "tool_call": 50,
+    "request_for_info": 25,
+    "cannot_answer": 25
+  },
+  "supervised_tokens_per_epoch": 3297,
+  "total_supervised_tokens_seen": 6594,
+  "hyperparams": {
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "epochs": 2,
+    "lr": 5e-05,
+    "grad_accum": 4,
+    "opt_steps": 50,
+    "weight_decay": 0.01,
+    "seed": 42,
+    "dtype": "torch.bfloat16"
+  },
+  "peak_vram_mib": 3122.4,
+  "total_train_seconds": 129.39,
+  "epoch_logs": [
+    {
+      "epoch": 1,
+      "avg_loss": 0.6073,
+      "lr_end": 2.934e-05,
+      "seconds": 65.39,
+      "opt_steps_so_far": 25
+    },
+    {
+      "epoch": 2,
+      "avg_loss": 0.4173,
+      "lr_end": 0.0,
+      "seconds": 63.99,
+      "opt_steps_so_far": 50
+    }
+  ]
+}

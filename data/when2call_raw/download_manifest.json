@@ -1,0 +1,35 @@
+{
+  "repo_id": "nvidia/When2Call",
+  "commit_sha": "0582f7749df63a96fdc3070932e83e72396ace53",
+  "downloaded_at": "2026-11-30T00:39:24+08:00",
+  "files": [
+    {
+      "repo_path": "train/when2call_train_sft.jsonl",
+      "local_path": "D:\\LENOVO\\AAA\\python\\toolcall_lab\\data\\when2call_raw\\train\\when2call_train_sft.jsonl",
+      "bytes": 23867125,
+      "lines": 15000,
+      "sha256": "3eb20258557513579995ff55c09fcc33fabf2cd2004dea49dc3a0ba9880e631c"
+    },
+    {
+      "repo_path": "train/when2call_train_pref.jsonl",
+      "local_path": "D:\\LENOVO\\AAA\\python\\toolcall_lab\\data\\when2call_raw\\train\\when2call_train_pref.jsonl",
+      "bytes": 17369692,
+      "lines": 9000,
+      "sha256": "d90637f108fabf1b097493c5818c3692e1d73140259d2f8e490536255e765bc4"
+    },
+    {
+      "repo_path": "test/when2call_test_mcq.jsonl",
+      "local_path": "D:\\LENOVO\\AAA\\python\\toolcall_lab\\data\\when2call_raw\\test\\when2call_test_mcq.jsonl",
+      "bytes": 20424385,
+      "lines": 3652,
+      "sha256": "8c3694e583eeeb8dbc297e6cd90da70efc68efa4b6adb7227523e828c6b7b14c"
+    },
+    {
+      "repo_path": "test/when2call_test_llm_judge.jsonl",
+      "local_path": "D:\\LENOVO\\AAA\\python\\toolcall_lab\\data\\when2call_raw\\test\\when2call_test_llm_judge.jsonl",
+      "bytes": 1757306,
+      "lines": 300,
+      "sha256": "0b710578e3b02479e5acf5688140ec5edf71383fa5c093481c7536b57fd13b25"
+    }
+  ]
+}

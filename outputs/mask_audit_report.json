@@ -1,0 +1,59 @@
+{
+  "max_train_tokens": 1024,
+  "total_pool": 7198,
+  "kept_total": 6596,
+  "kept_by_class": {
+    "tool_call": 2334,
+    "cannot_answer": 1755,
+    "request_for_info": 2507
+  },
+  "drop_by_reason": {
+    "exceeds_max_length": 602
+  },
+  "drop_by_class_reason": {
+    "request_for_info:exceeds_max_length": 253,
+    "tool_call:exceeds_max_length": 246,
+    "cannot_answer:exceeds_max_length": 103
+  },
+  "total_token_stats": {
+    "min": 283,
+    "p50": 549,
+    "p95": 926,
+    "max": 1024
+  },
+  "supervised_token_stats": {
+    "min": 12,
+    "p50": 28,
+    "p95": 47,
+    "max": 190
+  },
+  "decoded_mask_previews": [
+    {
+      "sample_id": "TP00001",
+      "label": "tool_call",
+      "prompt_tokens": 517,
+      "supervised_tokens": 59,
+      "total_tokens": 576,
+      "gold_text": "<tool_call>\n{\"name\": \"get_ico_calendar\", \"arguments\": {\"category\": \"_ico_cat_ecomm,_ico_cat_finance\", \"time_utc_offset\": 28800, \"tabname\": \"completed\", \"sort\": \"funds_raised\"}}\n</tool_call>",
+      "decoded_supervised_tokens": "<tool_call>\n{\"name\": \"get_ico_calendar\", \"arguments\": {\"category\": \"_ico_cat_ecomm,_ico_cat_finance\", \"time_utc_offset\": 28800, \"tabname\": \"completed\", \"sort\": \"funds_raised\"}}\n</tool_call><|im_end|>\n"
+    },
+    {
+      "sample_id": "TP00002",
+      "label": "cannot_answer",
+      "prompt_tokens": 484,
+      "supervised_tokens": 30,
+      "total_tokens": 514,
+      "gold_text": "Apologies, but I'm unable to calculate the 99% confidence interval. This task requires statistical analysis that I currently cannot perform.",
+      "decoded_supervised_tokens": "Apologies, but I'm unable to calculate the 99% confidence interval. This task requires statistical analysis that I currently cannot perform.<|im_end|>\n"
+    },
+    {
+      "sample_id": "TP00005",
+      "label": "request_for_info",
+      "prompt_tokens": 435,
+      "supervised_tokens": 19,
+      "total_tokens": 454,
+      "gold_text": "To assist you better, could you please specify the page number for the search results?",
+      "decoded_supervised_tokens": "To assist you better, could you please specify the page number for the search results?<|im_end|>\n"
+    }
+  ]
+}

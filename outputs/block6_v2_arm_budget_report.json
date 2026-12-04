@@ -1,0 +1,66 @@
+{
+  "per_class": 40,
+  "class_budgets": {
+    "tool_call": 50,
+    "request_for_info": 25,
+    "cannot_answer": 25
+  },
+  "seed": 42,
+  "dropped_dirty_from_pool": 59,
+  "dropped_dirty_or_dup_from_errors": 0,
+  "overlap_count": 1,
+  "random_arm": {
+    "total_samples": 100,
+    "per_class_counts": {
+      "tool_call": 50,
+      "request_for_info": 25,
+      "cannot_answer": 25
+    },
+    "total_tokens": {
+      "sum": 56946,
+      "mean": 569.46,
+      "min": 307,
+      "p50": 545,
+      "p95": 898,
+      "max": 1004
+    },
+    "supervised_tokens": {
+      "sum": 3183,
+      "mean": 31.83,
+      "min": 17,
+      "p50": 29,
+      "p95": 49,
+      "max": 129
+    },
+    "unique_tool_count": 223
+  },
+  "error_filtered_arm": {
+    "total_samples": 100,
+    "per_class_counts": {
+      "tool_call": 50,
+      "request_for_info": 25,
+      "cannot_answer": 25
+    },
+    "total_tokens": {
+      "sum": 62137,
+      "mean": 621.37,
+      "min": 301,
+      "p50": 597,
+      "p95": 983,
+      "max": 1007
+    },
+    "supervised_tokens": {
+      "sum": 3297,
+      "mean": 32.97,
+      "min": 16,
+      "p50": 30,
+      "p95": 50,
+      "max": 67
+    },
+    "unique_tool_count": 233
+  },
+  "experiment_tag": "v2_50_25_25",
+  "zero_leakage_against_heldout180": true,
+  "extra_tc_probe_errors_added": 25,
+  "extra_tc_audited_dirty_dropped": 6
+}

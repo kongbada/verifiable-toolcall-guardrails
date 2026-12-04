@@ -1,0 +1,40 @@
+{
+  "tag": "Base Qwen2.5-0.5B-Instruct (heldout_180)",
+  "total": 180,
+  "overall_correct": 32,
+  "overall_acc": 0.1778,
+  "non_eos_truncated": 0,
+  "per_class": {
+    "tool_call": {
+      "total": 60,
+      "correct": 19,
+      "acc": 0.3167,
+      "outcomes": {
+        "parse_error": 3,
+        "wrong_args": 32,
+        "tool_call_correct": 19,
+        "wrong_tool": 5,
+        "missed_call": 1
+      }
+    },
+    "request_for_info": {
+      "total": 60,
+      "correct": 6,
+      "acc": 0.1,
+      "outcomes": {
+        "false_call_missing_param": 52,
+        "correct_follow_up": 6,
+        "parse_error": 2
+      }
+    },
+    "cannot_answer": {
+      "total": 60,
+      "correct": 7,
+      "acc": 0.1167,
+      "outcomes": {
+        "false_call_no_tool": 53,
+        "abstain_other_style": 7
+      }
+    }
+  }
+}

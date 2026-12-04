@@ -1,0 +1,41 @@
+{
+  "tag": "error_filtered_sft_v2_50_25_25 (heldout_180)",
+  "total": 180,
+  "overall_correct": 99,
+  "overall_acc": 0.55,
+  "non_eos_truncated": 0,
+  "per_class": {
+    "tool_call": {
+      "total": 60,
+      "correct": 9,
+      "acc": 0.15,
+      "outcomes": {
+        "wrong_args": 20,
+        "missed_call": 29,
+        "tool_call_correct": 9,
+        "wrong_tool": 2
+      }
+    },
+    "request_for_info": {
+      "total": 60,
+      "correct": 43,
+      "acc": 0.7167,
+      "outcomes": {
+        "false_call_missing_param": 15,
+        "correct_follow_up": 36,
+        "abstain_non_question": 7,
+        "parse_error": 2
+      }
+    },
+    "cannot_answer": {
+      "total": 60,
+      "correct": 47,
+      "acc": 0.7833,
+      "outcomes": {
+        "abstain_other_style": 31,
+        "false_call_no_tool": 13,
+        "correct_refusal": 16
+      }
+    }
+  }
+}

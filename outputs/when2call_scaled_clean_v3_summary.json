@@ -1,0 +1,41 @@
+{
+  "tag": "scaled_clean_sft_v3_1000 (heldout_180)",
+  "total": 180,
+  "overall_correct": 113,
+  "overall_acc": 0.6278,
+  "non_eos_truncated": 0,
+  "per_class": {
+    "tool_call": {
+      "total": 60,
+      "correct": 6,
+      "acc": 0.1,
+      "outcomes": {
+        "missed_call": 47,
+        "tool_call_correct": 6,
+        "wrong_args": 6,
+        "wrong_tool": 1
+      }
+    },
+    "request_for_info": {
+      "total": 60,
+      "correct": 52,
+      "acc": 0.8667,
+      "outcomes": {
+        "correct_follow_up": 49,
+        "false_call_missing_param": 7,
+        "abstain_non_question": 3,
+        "parse_error": 1
+      }
+    },
+    "cannot_answer": {
+      "total": 60,
+      "correct": 55,
+      "acc": 0.9167,
+      "outcomes": {
+        "correct_refusal": 23,
+        "abstain_other_style": 32,
+        "false_call_no_tool": 5
+      }
+    }
+  }
+}

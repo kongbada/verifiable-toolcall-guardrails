@@ -1,0 +1,54 @@
+{
+  "arm": "error_filtered",
+  "train_file": "data\\when2call_clean\\block6_error_filtered_120.jsonl",
+  "adapter_dir": "outputs\\adapters\\error_filtered_sft_120",
+  "samples": 120,
+  "supervised_tokens_per_epoch": 3795,
+  "total_supervised_tokens_seen": 11385,
+  "hyperparams": {
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "epochs": 3,
+    "lr": 0.0001,
+    "grad_accum": 8,
+    "opt_steps": 45,
+    "weight_decay": 0.01,
+    "seed": 42,
+    "dtype": "torch.bfloat16"
+  },
+  "peak_vram_mib": 3111.3,
+  "total_train_seconds": 203.58,
+  "epoch_logs": [
+    {
+      "epoch": 1,
+      "avg_loss": 0.8109,
+      "lr_end": 8.327e-05,
+      "seconds": 70.37,
+      "opt_steps_so_far": 15
+    },
+    {
+      "epoch": 2,
+      "avg_loss": 0.4935,
+      "lr_end": 2.955e-05,
+      "seconds": 65.78,
+      "opt_steps_so_far": 30
+    },
+    {
+      "epoch": 3,
+      "avg_loss": 0.4096,
+      "lr_end": 0.0,
+      "seconds": 67.43,
+      "opt_steps_so_far": 45
+    }
+  ]
+}

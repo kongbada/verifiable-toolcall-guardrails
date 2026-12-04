@@ -1,0 +1,39 @@
+{
+  "tag": "random_sft_120 (heldout_180)",
+  "total": 180,
+  "overall_correct": 117,
+  "overall_acc": 0.65,
+  "non_eos_truncated": 0,
+  "per_class": {
+    "tool_call": {
+      "total": 60,
+      "correct": 1,
+      "acc": 0.0167,
+      "outcomes": {
+        "missed_call": 58,
+        "tool_call_correct": 1,
+        "wrong_args": 1
+      }
+    },
+    "request_for_info": {
+      "total": 60,
+      "correct": 58,
+      "acc": 0.9667,
+      "outcomes": {
+        "correct_follow_up": 53,
+        "abstain_non_question": 5,
+        "false_call_missing_param": 2
+      }
+    },
+    "cannot_answer": {
+      "total": 60,
+      "correct": 58,
+      "acc": 0.9667,
+      "outcomes": {
+        "correct_refusal": 15,
+        "abstain_other_style": 43,
+        "false_call_no_tool": 2
+      }
+    }
+  }
+}

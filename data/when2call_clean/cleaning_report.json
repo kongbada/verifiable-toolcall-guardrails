@@ -1,0 +1,52 @@
+{
+  "seed": 42,
+  "heldout": {
+    "path": "D:\\LENOVO\\AAA\\python\\toolcall_lab\\data\\when2call_clean\\heldout_180.jsonl",
+    "raw_judge_rows": 300,
+    "clean_judge_rows": 278,
+    "mcq_topup_used": 0,
+    "final_total": 180,
+    "class_counts": {
+      "tool_call": 60,
+      "request_for_info": 60,
+      "cannot_answer": 60
+    },
+    "unique_source_ids": 180,
+    "unique_tools": 205,
+    "judge_clean_drops": {
+      "empty_tools": 17,
+      "unsupported_prop_type": 5
+    },
+    "judge_dedup_drops": {
+      "dup_source_id_in_judge": 17,
+      "dup_question_in_judge": 1
+    }
+  },
+  "train_pool": {
+    "path": "D:\\LENOVO\\AAA\\python\\toolcall_lab\\data\\when2call_clean\\train_pool.jsonl",
+    "raw_pref_rows": 9000,
+    "final_total": 7198,
+    "class_counts": {
+      "tool_call": 2580,
+      "cannot_answer": 1858,
+      "request_for_info": 2760
+    },
+    "unique_questions": 7198,
+    "unique_tools": 3009,
+    "drops_by_reason": {
+      "gold_arg_type_mismatch_integer": 38,
+      "unsupported_prop_type": 360,
+      "empty_tools": 861,
+      "overlap_heldout_tool": 43,
+      "duplicate_tool_name_in_sample": 36,
+      "dup_question_in_train": 454,
+      "gold_arg_type_mismatch_string": 7,
+      "gold_arg_type_mismatch_array": 3
+    }
+  },
+  "leakage_checks": {
+    "question_overlap": 0,
+    "tool_name_overlap": 0,
+    "roundtrip_parser_verified": true
+  }
+}

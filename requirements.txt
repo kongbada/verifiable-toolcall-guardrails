@@ -1,0 +1,12 @@
+# Note: Offline unit tests, replay_cli.py, and --compare-table1 run on Python 3.10+ stdlib only.
+
+# Dataset download (download_when2call.py)
+requests>=2.31.0
+
+# Local GPU inference & LoRA SFT (eval_business_suite.py, run_block5/6_*.py)
+torch>=2.3.0
+transformers>=4.44.0
+peft>=0.12.0
+accelerate>=0.33.0
+safetensors>=0.4.3
+huggingface-hub>=0.24.0

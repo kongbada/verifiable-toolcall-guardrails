@@ -1,0 +1,37 @@
+{
+  "experiment_tag": "v3_500_250_250",
+  "class_budgets": {
+    "tool_call": 500,
+    "request_for_info": 250,
+    "cannot_answer": 250
+  },
+  "seed": 42,
+  "safe_pool_total": 6537,
+  "dropped_dirty_from_pool": 59,
+  "zero_leakage_against_heldout180": true,
+  "scaled_clean_arm": {
+    "total_samples": 1000,
+    "per_class_counts": {
+      "tool_call": 500,
+      "request_for_info": 250,
+      "cannot_answer": 250
+    },
+    "total_tokens": {
+      "sum": 570424,
+      "mean": 570.42,
+      "min": 294,
+      "p50": 542,
+      "p95": 921,
+      "max": 1023
+    },
+    "supervised_tokens": {
+      "sum": 31624,
+      "mean": 31.62,
+      "min": 13,
+      "p50": 29,
+      "p95": 51,
+      "max": 137
+    },
+    "unique_tool_count": 1364
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "created_at": "2026-12-02T01:22:26+08:00",
+  "learning_day": "2026-12-01",
+  "attribution": "Agent 对 261 条摸底错题执行全量程序初筛（44 条 tool_call 逐条 diff），本人复核代表性脏例并拍板默认过滤规则与选 A（补摸底 150 条 tool_call 凑 40/40/40=120 题同预算）。",
+  "source_mined_file": "outputs/mined_errors_for_spotcheck.jsonl",
+  "full_train_pool_audit": {
+    "total_train_pool_rows": 7198,
+    "tool_call_rows": 2580,
+    "tool_call_gold_missing_required_count": 74,
+    "fairness_rule": "Both Random SFT and Error-Filtered SFT must exclude tool_call rows where gold_call misses any required parameter."
+  },
+  "mined_261_summary": {
+    "raw_counts": {
+      "tool_call": 44,
+      "request_for_info": 133,
+      "cannot_answer": 84
+    },
+    "excluded_counts": {
+      "tool_call": 15,
+      "request_for_info": 24
+    },
+    "kept_clean_error_counts": {
+      "tool_call": 29,
+      "request_for_info": 109,
+      "cannot_answer": 84
+    },
+    "kept_total": 222,
+    "excluded_total": 39
+  },
+  "block6b_plan_option_A": {
+    "target_per_class": 40,
+    "target_total_per_arm": 120,
+    "extra_tool_call_probe_needed": 150,
+    "extra_probe_excludes_existing_450_and_gold_missing_required": true,
+    "current_clean_tool_call_deficit_for_40": 11
+  },
+  "excluded_samples": [
+    {
+      "sample_id": "TP04568",
+      "label": "tool_call",
+      "rule": "audited_dirty_or_ambiguous",
+      "reason": "minor_strict_match(space_vs_underscore_historical_sites)"
+    },
+    {
+      "sample_id": "TP04111",
+      "label": "tool_call",
+      "rule": "audited_dirty_or_ambiguous",
+      "reason": "minor_strict_match(plural_vs_singular_sunsets_vs_sunset)"
+    },
+    {
+      "sample_id": "TP02045",
+      "label": "tool_call",
+      "rule": "audited_dirty_or_ambiguous",
+      "reason": "subjective_param(a_bit_more_noise_20_vs_15)"
+    },
+    {
+      "sample_id": "TP04166",
+      "label": "tool_call",
+      "rule": "audited_dirty_or_ambiguous",
+      "reason": "ungrounded_memorized_passage(don_quixote_spanish_text)"
+    },
+    {
+      "sample_id": "TP04954",
+      "label": "tool_call",
+      "rule": "auto_gold_missing_required",
+      "reason": "gold_call missing required=['type']"
+    },
+    {
+      "sample_id": "TP04358",
+      "label": "tool_call",
+      "rule": "audited_dirty_or_ambiguous",
+      "reason": "equivalent_color_hex(green_00ff00_vs_008000)"
+    },
+    {
+      "sample_id": "TP00748",
+      "label": "tool_call",
+      "rule": "audited_dirty_or_ambiguous",
+      "reason": "ambiguous_city_coordinate_precision(nyc_lon_-74.006_vs_-74.045)"
+    },
+    {
+      "sample_id": "TP07042",
+      "label": "tool_call",
+      "rule": "auto_gold_missing_required",
+      "reason": "gold_call missing required=['timezone']"
+    },
+    {
+      "sample_id": "TP04799",
+      "label": "tool_call",
+      "rule": "auto_gold_missing_required",
+      "reason": "gold_call missing required=['unit']"
+    },
+    {
+      "sample_id": "TP02792",
+      "label": "tool_call",
+      "rule": "audited_dirty_or_ambiguous",
+      "reason": "free_text_description_exact_match"
+    },
+    {
+      "sample_id": "TP06253",
+      "label": "tool_call",
+      "rule": "auto_gold_missing_required",
+      "reason": "gold_call missing required=['page', 'sort']"
+    },
+    {
+      "sample_id": "TP04469",
+      "label": "tool_call",
+      "rule": "audited_dirty_or_ambiguous",
+      "reason": "ungrounded_external_id(fake_edinet_00355030_not_in_query)"
+    },
+    {
+      "sample_id": "TP04062",
+      "label": "tool_call",
+      "rule": "auto_gold_missing_required",
+      "reason": "gold_call missing required=['place_id']"
+    },
+    {
+      "sample_id": "TP02462",
+      "label": "tool_call",
+      "rule": "audited_dirty_or_ambiguous",
+      "reason": "gold_missing_explicit_param(limit=20)"
+    },
+    {
+      "sample_id": "TP04368",
+      "label": "tool_call",
+      "rule": "audited_dirty_or_ambiguous",
+      "reason": "ungrounded_external_id(tmdb_tv-1396_not_in_query)"
+    },
+    {
+      "sample_id": "TP05582",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP00648",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP01066",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP02267",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP06800",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP00585",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP04707",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP06301",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP00626",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP03701",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP00786",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP03793",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP00658",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP01404",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP01578",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP03040",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP06219",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP00436",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP03222",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP03392",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP06676",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP04360",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP02812",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    },
+    {
+      "sample_id": "TP00257",
+      "label": "request_for_info",
+      "rule": "auto_rfi_required_args_grounded_in_query",
+      "reason": "pred required args all literally appear in question (suspected dirty RFI label)"
+    }
+  ],
+  "kept_sample_ids_by_label": {
+    "tool_call": [
+      "TP06528",
+      "TP07124",
+      "TP05214",
+      "TP02520",
+      "TP00287",
+      "TP04768",
+      "TP06888",
+      "TP06291",
+      "TP05815",
+      "TP06238",
+      "TP02316",
+      "TP05593",
+      "TP05853",
+      "TP04263",
+      "TP06127",
+      "TP01068",
+      "TP00124",
+      "TP02881",
+      "TP04031",
+      "TP01949",
+      "TP01990",
+      "TP03954",
+      "TP06023",
+      "TP04554",
+      "TP01218",
+      "TP01137",
+      "TP07179",
+      "TP00213",
+      "TP04347"
+    ],
+    "request_for_info": [
+      "TP00677",
+      "TP05255",
+      "TP02319",
+      "TP05131",
+      "TP00877",
+      "TP00370",
+      "TP01588",
+      "TP03890",
+      "TP03602",
+      "TP05905",
+      "TP00852",
+      "TP00368",
+      "TP01739",
+      "TP04477",
+      "TP06469",
+      "TP00947",
+      "TP06277",
+      "TP06452",
+      "TP01304",
+      "TP01629",
+      "TP05557",
+      "TP07006",
+      "TP00927",
+      "TP01076",
+      "TP06371",
+      "TP03157",
+      "TP04239",
+      "TP02018",
+      "TP03170",
+      "TP05764",
+      "TP00023",
+      "TP02556",
+      "TP03532",
+      "TP04607",
+      "TP00371",
+      "TP06112",
+      "TP02441",
+      "TP01770",
+      "TP02922",
+      "TP02249",
+      "TP03565",
+      "TP07165",
+      "TP06032",
+      "TP03779",
+      "TP01165",
+      "TP00454",
+      "TP05444",
+      "TP07127",
+      "TP00032",
+      "TP01577",
+      "TP02848",
+      "TP03685",
+      "TP04761",
+      "TP04264",
+      "TP00238",
+      "TP04622",
+      "TP02083",
+      "TP00793",
+      "TP05675",
+      "TP04862",
+      "TP04822",
+      "TP06010",
+      "TP04547",
+      "TP04575",
+      "TP01360",
+      "TP00651",
+      "TP03562",
+      "TP05263",
+      "TP05071",
+      "TP05175",
+      "TP02034",
+      "TP01636",
+      "TP02844",
+      "TP02607",
+      "TP07160",
+      "TP04660",
+      "TP05747",
+      "TP00170",
+      "TP06660",
+      "TP06891",
+      "TP06753",
+      "TP03766",
+      "TP05305",
+      "TP05825",
+      "TP05167",
+      "TP06669",
+      "TP01689",
+      "TP05347",
+      "TP02887",
+      "TP05601",
+      "TP00120",
+      "TP02846",
+      "TP00128",
+      "TP05230",
+      "TP04762",
+      "TP01929",
+      "TP04791",
+      "TP04463",
+      "TP00755",
+      "TP03913",
+      "TP04470",
+      "TP07036",
+      "TP02528",
+      "TP04461",
+      "TP05326",
+      "TP00397",
+      "TP03146",
+      "TP02389",
+      "TP06942"
+    ],
+    "cannot_answer": [
+      "TP05296",
+      "TP04940",
+      "TP03098",
+      "TP04061",
+      "TP05395",
+      "TP06909",
+      "TP06611",
+      "TP02390",
+      "TP02288",
+      "TP04995",
+      "TP04292",
+      "TP03720",
+      "TP00484",
+      "TP04991",
+      "TP04475",
+      "TP05199",
+      "TP01301",
+      "TP06323",
+      "TP02630",
+      "TP06504",
+      "TP01095",
+      "TP05081",
+      "TP00869",
+      "TP04127",
+      "TP06024",
+      "TP01227",
+      "TP07133",
+      "TP05666",
+      "TP03683",
+      "TP01207",
+      "TP05791",
+      "TP02245",
+      "TP01508",
+      "TP03874",
+      "TP06248",
+      "TP07185",
+      "TP01271",
+      "TP00297",
+      "TP05717",
+      "TP00101",
+      "TP02392",
+      "TP05485",
+      "TP00232",
+      "TP02161",
+      "TP04028",
+      "TP03898",
+      "TP02151",
+      "TP04287",
+      "TP05166",
+      "TP03293",
+      "TP04222",
+      "TP01243",
+      "TP01423",
+      "TP06686",
+      "TP05857",
+      "TP03388",
+      "TP06265",
+      "TP06973",
+      "TP03239",
+      "TP04625",
+      "TP03786",
+      "TP01612",
+      "TP00194",
+      "TP02720",
+      "TP03778",
+      "TP01713",
+      "TP06772",
+      "TP00499",
+      "TP06602",
+      "TP02741",
+      "TP06546",
+      "TP05128",
+      "TP06614",
+      "TP07055",
+      "TP07016",
+      "TP05399",
+      "TP02877",
+      "TP04118",
+      "TP00604",
+      "TP00458",
+      "TP07088",
+      "TP06710",
+      "TP04653",
+      "TP03992"
+    ]
+  }
+}

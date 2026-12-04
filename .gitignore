@@ -1,0 +1,45 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment variables & local secrets
+.env
+.env.*
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local task scratch directory
+_任务临时/
+
+# Generated SQLite database (rebuilt automatically by tools_sqlite.py)
+data/orders.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw & cleaned When2Call datasets (re-download via download_when2call.py & build_when2call_splits.py)
+data/when2call_raw/*
+!data/when2call_raw/download_manifest.json
+data/when2call_clean/*.jsonl
+
+# LoRA adapters & model weight binaries
+outputs/adapters/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Large intermediate mining logs (keep frozen evaluation replays for zero-GPU reproduction)
+outputs/*.jsonl
+!outputs/business_eval_results.jsonl
+!outputs/when2call_*_heldout180.jsonl

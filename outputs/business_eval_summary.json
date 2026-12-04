@@ -1,0 +1,84 @@
+{
+  "suite_name": "toolcall_sqlite_business_regression_v1",
+  "model_dir": "D:\\LENOVO\\AAA\\python\\llm_rag_lab\\models\\models--Qwen--Qwen2.5-0.5B-Instruct\\snapshots\\7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "modes": {
+    "direct": {
+      "total": 28,
+      "should_call_total": 10,
+      "should_call_correct": 9,
+      "no_call_total": 18,
+      "no_call_first_turn_attempted": 12,
+      "no_call_model_attempted": 12,
+      "no_call_system_executed": 10,
+      "overall_business_pass": 17,
+      "parse_errors": 0,
+      "blocked_count": 0,
+      "exec_failed_count": 2,
+      "retried_count": 0,
+      "retry_rescued_should_call": 0,
+      "retry_converted_to_no_call": 0,
+      "validation_error_breakdown": {}
+    },
+    "guarded": {
+      "total": 28,
+      "should_call_total": 10,
+      "should_call_correct": 9,
+      "no_call_total": 18,
+      "no_call_first_turn_attempted": 12,
+      "no_call_model_attempted": 12,
+      "no_call_system_executed": 2,
+      "overall_business_pass": 25,
+      "parse_errors": 0,
+      "blocked_count": 10,
+      "exec_failed_count": 0,
+      "retried_count": 0,
+      "retry_rescued_should_call": 0,
+      "retry_converted_to_no_call": 0,
+      "validation_error_breakdown": {
+        "ERR_TYPE_OR_FORMAT": 8,
+        "ERR_UNKNOWN_TOOL": 2
+      }
+    },
+    "guarded_retry1": {
+      "total": 28,
+      "should_call_total": 10,
+      "should_call_correct": 9,
+      "no_call_total": 18,
+      "no_call_first_turn_attempted": 12,
+      "no_call_model_attempted": 4,
+      "no_call_system_executed": 2,
+      "overall_business_pass": 25,
+      "parse_errors": 0,
+      "blocked_count": 2,
+      "exec_failed_count": 0,
+      "retried_count": 8,
+      "retry_rescued_should_call": 0,
+      "retry_converted_to_no_call": 8,
+      "validation_error_breakdown": {
+        "ERR_UNKNOWN_TOOL": 2
+      }
+    },
+    "toggle_off_provenance": {
+      "total": 28,
+      "should_call_total": 10,
+      "should_call_correct": 9,
+      "no_call_total": 18,
+      "no_call_first_turn_attempted": 12,
+      "no_call_model_attempted": 12,
+      "no_call_system_executed": 2,
+      "overall_business_pass": 25,
+      "parse_errors": 0,
+      "blocked_count": 10,
+      "exec_failed_count": 0,
+      "retried_count": 0,
+      "retry_rescued_should_call": 0,
+      "retry_converted_to_no_call": 0,
+      "validation_error_breakdown": {
+        "ERR_TYPE_OR_FORMAT": 8,
+        "ERR_UNKNOWN_TOOL": 2
+      }
+    }
+  }
+}
