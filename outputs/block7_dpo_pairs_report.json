@@ -1,0 +1,36 @@
+{
+  "experiment_tag": "v4_dpo_rpo_1000",
+  "seed": 42,
+  "max_train_tokens": 1024,
+  "total_pairs": 1000,
+  "chosen_class_counts": {
+    "cannot_answer": 250,
+    "tool_call": 500,
+    "request_for_info": 250
+  },
+  "bucket_available_after_clean": {
+    "tool_call_vs_TEXT": 2268,
+    "request_for_info_vs_TOOLCALL": 836,
+    "request_for_info_vs_TEXT": 1655,
+    "cannot_answer_vs_TOOLCALL": 592,
+    "cannot_answer_vs_TEXT": 1152
+  },
+  "bucket_selected": {
+    "tool_call_vs_TEXT": 500,
+    "request_for_info_vs_TOOLCALL": 175,
+    "request_for_info_vs_TEXT": 75,
+    "cannot_answer_vs_TOOLCALL": 175,
+    "cannot_answer_vs_TEXT": 75
+  },
+  "drops_by_reason": {
+    "chosen:exceeds_max_length": 587,
+    "gold_missing_required": 74,
+    "rejected:exceeds_max_length": 34
+  },
+  "chosen_sup_tokens_sum": 31239,
+  "rejected_sup_tokens_sum": 36365,
+  "max_chosen_total_tokens": 1023,
+  "max_rejected_total_tokens": 1016,
+  "zero_leakage_against_heldout180": true,
+  "rejected_toolcall_format_normalized_to_qwen": true
+}

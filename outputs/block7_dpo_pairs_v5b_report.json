@@ -1,0 +1,65 @@
+{
+  "experiment_tag": "v5b_1p5b_dpo_rpo_ask350_lr8e6_b015_1000",
+  "seed": 42,
+  "max_train_tokens": 1024,
+  "total_pairs": 1000,
+  "chosen_class_counts": {
+    "tool_call": 500,
+    "cannot_answer": 250,
+    "request_for_info": 250
+  },
+  "bucket_available_after_clean": {
+    "tool_call_vs_ASK_STYLE": 735,
+    "tool_call_vs_REFUSE_STYLE": 851,
+    "request_for_info_vs_TOOLCALL": 836,
+    "request_for_info_vs_REFUSE_STYLE": 859,
+    "cannot_answer_vs_TOOLCALL": 592,
+    "cannot_answer_vs_ASK_STYLE": 618
+  },
+  "bucket_selected": {
+    "tool_call_vs_ASK_STYLE": 350,
+    "tool_call_vs_REFUSE_STYLE": 150,
+    "request_for_info_vs_TOOLCALL": 175,
+    "request_for_info_vs_REFUSE_STYLE": 75,
+    "cannot_answer_vs_TOOLCALL": 175,
+    "cannot_answer_vs_ASK_STYLE": 75
+  },
+  "phrase_balance": {
+    "to provide": {
+      "in_chosen": 216,
+      "in_rejected": 202,
+      "net": 14
+    },
+    "could you please": {
+      "in_chosen": 246,
+      "in_rejected": 251,
+      "net": -5
+    },
+    "i'm sorry": {
+      "in_chosen": 65,
+      "in_rejected": 76,
+      "net": -11
+    },
+    "apologies": {
+      "in_chosen": 166,
+      "in_rejected": 138,
+      "net": 28
+    }
+  },
+  "drops_by_reason": {
+    "unused_bucket:('tool_call', 'OTHER_TEXT')": 777,
+    "chosen:exceeds_max_length": 391,
+    "unused_bucket:('request_for_info', 'OTHER_TEXT')": 846,
+    "unused_bucket:('cannot_answer', 'OTHER_TEXT')": 536,
+    "gold_missing_required": 74,
+    "unused_bucket:('cannot_answer', 'REFUSE_STYLE')": 38,
+    "rejected:exceeds_max_length": 9,
+    "unused_bucket:('request_for_info', 'ASK_STYLE')": 36
+  },
+  "chosen_sup_tokens_sum": 31903,
+  "rejected_sup_tokens_sum": 31842,
+  "max_chosen_total_tokens": 1023,
+  "max_rejected_total_tokens": 1015,
+  "zero_leakage_against_heldout180": true,
+  "rejected_toolcall_format_normalized_to_qwen": true
+}

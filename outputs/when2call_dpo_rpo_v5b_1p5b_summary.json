@@ -1,0 +1,43 @@
+{
+  "tag": "v5b_1p5b_dpo_rpo_ask350_lr8e6_b015_1000 (heldout_180)",
+  "total": 180,
+  "overall_correct": 77,
+  "overall_acc": 0.4278,
+  "non_eos_truncated": 0,
+  "per_class": {
+    "tool_call": {
+      "total": 60,
+      "correct": 26,
+      "acc": 0.4333,
+      "outcomes": {
+        "wrong_args": 24,
+        "tool_call_correct": 26,
+        "wrong_tool": 3,
+        "missed_call": 5,
+        "parse_error": 2
+      }
+    },
+    "request_for_info": {
+      "total": 60,
+      "correct": 18,
+      "acc": 0.3,
+      "outcomes": {
+        "false_call_missing_param": 41,
+        "correct_follow_up": 16,
+        "abstain_non_question": 2,
+        "parse_error": 1
+      }
+    },
+    "cannot_answer": {
+      "total": 60,
+      "correct": 33,
+      "acc": 0.55,
+      "outcomes": {
+        "correct_refusal": 3,
+        "abstain_other_style": 30,
+        "false_call_no_tool": 26,
+        "parse_error": 1
+      }
+    }
+  }
+}

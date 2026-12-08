@@ -1,0 +1,41 @@
+{
+  "tag": "v5_1p5b_dpo_rpo_bal_lr1p5e5_1000 (heldout_180)",
+  "total": 180,
+  "overall_correct": 114,
+  "overall_acc": 0.6333,
+  "non_eos_truncated": 0,
+  "per_class": {
+    "tool_call": {
+      "total": 60,
+      "correct": 20,
+      "acc": 0.3333,
+      "outcomes": {
+        "wrong_args": 12,
+        "missed_call": 24,
+        "tool_call_correct": 20,
+        "parse_error": 2,
+        "wrong_tool": 2
+      }
+    },
+    "request_for_info": {
+      "total": 60,
+      "correct": 38,
+      "acc": 0.6333,
+      "outcomes": {
+        "false_call_missing_param": 22,
+        "correct_follow_up": 35,
+        "abstain_non_question": 3
+      }
+    },
+    "cannot_answer": {
+      "total": 60,
+      "correct": 56,
+      "acc": 0.9333,
+      "outcomes": {
+        "correct_refusal": 3,
+        "abstain_other_style": 53,
+        "false_call_no_tool": 4
+      }
+    }
+  }
+}

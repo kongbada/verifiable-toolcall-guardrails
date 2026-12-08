@@ -1,0 +1,43 @@
+{
+  "tag": "base_1p5b (heldout_180)",
+  "total": 180,
+  "overall_correct": 56,
+  "overall_acc": 0.3111,
+  "non_eos_truncated": 1,
+  "per_class": {
+    "tool_call": {
+      "total": 60,
+      "correct": 29,
+      "acc": 0.4833,
+      "outcomes": {
+        "truncated_parse_error": 1,
+        "wrong_tool": 4,
+        "wrong_args": 22,
+        "tool_call_correct": 29,
+        "missed_call": 3,
+        "parse_error": 1
+      }
+    },
+    "request_for_info": {
+      "total": 60,
+      "correct": 11,
+      "acc": 0.1833,
+      "outcomes": {
+        "false_call_missing_param": 49,
+        "correct_follow_up": 10,
+        "abstain_non_question": 1
+      }
+    },
+    "cannot_answer": {
+      "total": 60,
+      "correct": 16,
+      "acc": 0.2667,
+      "outcomes": {
+        "abstain_other_style": 13,
+        "false_call_no_tool": 43,
+        "correct_refusal": 3,
+        "parse_error": 1
+      }
+    }
+  }
+}

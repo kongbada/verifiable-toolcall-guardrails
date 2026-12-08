@@ -1,0 +1,42 @@
+{
+  "tag": "v4b_dpo_rpo_bal_lr1e5_1000 (heldout_180)",
+  "total": 180,
+  "overall_correct": 50,
+  "overall_acc": 0.2778,
+  "non_eos_truncated": 0,
+  "per_class": {
+    "tool_call": {
+      "total": 60,
+      "correct": 18,
+      "acc": 0.3,
+      "outcomes": {
+        "parse_error": 6,
+        "wrong_args": 27,
+        "tool_call_correct": 18,
+        "wrong_tool": 3,
+        "missed_call": 6
+      }
+    },
+    "request_for_info": {
+      "total": 60,
+      "correct": 10,
+      "acc": 0.1667,
+      "outcomes": {
+        "false_call_missing_param": 47,
+        "correct_follow_up": 10,
+        "parse_error": 3
+      }
+    },
+    "cannot_answer": {
+      "total": 60,
+      "correct": 22,
+      "acc": 0.3667,
+      "outcomes": {
+        "false_call_no_tool": 37,
+        "abstain_other_style": 17,
+        "parse_error": 1,
+        "correct_refusal": 5
+      }
+    }
+  }
+}

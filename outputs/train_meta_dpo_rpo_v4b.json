@@ -1,0 +1,85 @@
+{
+  "experiment_tag": "v4b_dpo_rpo_bal_lr1e5_1000",
+  "method": "LoRA_DPO_plus_NLL_RPO",
+  "pairs_file": "data\\when2call_clean\\block7_dpo_pairs_v4b_1000.jsonl",
+  "adapter_dir": "outputs\\adapters\\dpo_rpo_v4b_1000",
+  "pairs": 1000,
+  "hyperparams": {
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "beta": 0.1,
+    "alpha_nll": 0.2,
+    "epochs": 1,
+    "lr": 1e-05,
+    "grad_accum": 8,
+    "opt_steps": 125,
+    "weight_decay": 0.01,
+    "seed": 42,
+    "dtype": "torch.bfloat16"
+  },
+  "ref_precompute_seconds": 96.43,
+  "train_seconds": 953.43,
+  "peak_vram_mib": 1731.9,
+  "step_logs": [
+    {
+      "opt_step": 25,
+      "total_loss": 0.822,
+      "dpo_loss": 0.6704,
+      "nll_loss": 0.7583,
+      "margin": 0.0528,
+      "reward_acc": 0.625,
+      "lr": 9.68e-06,
+      "elapsed_sec": 197.5
+    },
+    {
+      "opt_step": 50,
+      "total_loss": 0.761,
+      "dpo_loss": 0.5998,
+      "nll_loss": 0.8062,
+      "margin": 0.2541,
+      "reward_acc": 0.71,
+      "lr": 7.46e-06,
+      "elapsed_sec": 381.8
+    },
+    {
+      "opt_step": 75,
+      "total_loss": 0.7301,
+      "dpo_loss": 0.5437,
+      "nll_loss": 0.9322,
+      "margin": 0.4767,
+      "reward_acc": 0.73,
+      "lr": 4.1e-06,
+      "elapsed_sec": 557.6
+    },
+    {
+      "opt_step": 100,
+      "total_loss": 0.6553,
+      "dpo_loss": 0.4848,
+      "nll_loss": 0.8526,
+      "margin": 0.5934,
+      "reward_acc": 0.815,
+      "lr": 1.16e-06,
+      "elapsed_sec": 754.3
+    },
+    {
+      "opt_step": 125,
+      "total_loss": 0.6348,
+      "dpo_loss": 0.4707,
+      "nll_loss": 0.8201,
+      "margin": 0.6286,
+      "reward_acc": 0.855,
+      "lr": 0.0,
+      "elapsed_sec": 953.4
+    }
+  ]
+}
